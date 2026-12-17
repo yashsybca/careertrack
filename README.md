@@ -1,5 +1,8 @@
 # CareerTrack
 
+A full-stack job and internship application tracking platform built with React,
+Node.js, Express.js, and PostgreSQL.
+
 CareerTrack is a full-stack application for students and recent graduates to
 organise internship and job applications. It is being built as a dashboard
 where users can manage application details, follow status changes, and keep
