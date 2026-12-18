@@ -22,12 +22,13 @@ their career search in one place.
 - Per-user application isolation enforced by the API.
 - Application status history, recorded when an application is created or its
   status changes.
+- Dashboard application management with create, edit, delete, status updates,
+  search, status/type filters, and pagination.
 - PostgreSQL schema for users, applications, and status history.
 
 ### Still in progress
 
-- The dashboard is currently a placeholder; application-management screens,
-  statistics, charts, and interview/deadline views have not been built yet.
+- Dashboard charts and dedicated interview/deadline views are future additions.
 - CSV export and interview notes are future additions.
 
 ## Technologies
